@@ -57,5 +57,35 @@
 
 ## Training Networks
 
+1. Prep the data
 
+    - Turn text or categories into numbers (e.g., one‑hot).
+
+    - Scale numbers to the same range (0‑1 or standardize).
+
+2. Train with SGD
+
+    - Show the net one sample (or a small mini‑batch).
+
+    - Net makes a guess (forward pass).
+
+    - Compare guess to truth → get error.
+
+    - Push error backward and tweak weights (back‑prop).
+
+    - Repeat for many passes (epochs).
+
+3. Weight‑update knobs
+
+    - Learning rate (η): how big each tweak is.
+
+    - Momentum: smooths the tweaks, speeds things up.
+
+    - Decay: gradually shrink η to fine‑tune near the end.
+
+4. Predicting
+
+    - Keep the final weights + layout.
+
+    - Feed new data forward once → get the prediction.
 
