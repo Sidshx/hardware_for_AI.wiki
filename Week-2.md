@@ -55,5 +55,7 @@
 | **Binary classification** | 1 neuron, *sigmoid* | Probability in [0, 1]; threshold 0.5 → class 0/1 |
 | **Multi‑class classification** | *k* neurons (one per class), *softmax* | Class‑probability vector; highest‑prob neuron ⇒ predicted class |
 
+## Training Networks
+
 
 
